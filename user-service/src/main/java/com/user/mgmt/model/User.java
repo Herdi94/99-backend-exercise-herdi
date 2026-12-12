@@ -5,6 +5,7 @@ import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import lombok.*;
 import org.hibernate.annotations.CreationTimestamp;
+import org.hibernate.annotations.UpdateTimestamp;
 
 import java.time.LocalDateTime;
 
@@ -30,6 +31,7 @@ public class User {
     @Column(name = "CREATE_DATE", updatable = false)
     private LocalDateTime createDate;
 
+    @UpdateTimestamp
     @Column(name = "UPDATE_DATE", updatable = false)
     private LocalDateTime updateDate;
 }
